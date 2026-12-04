@@ -1,0 +1,14 @@
+==========================================
+Name: Yash Kataria | Roll No: 26010XXXXX | Date: Fri Dec  4 06:30:31 PM UTC 2026
+==========================================
+CPU Model : Intel(R) Core(TM) 5 210H
+CPU Cores : 2
+------------------------------------------
+Total Memory: 3.8Gi  |  Used Memory: 3.0Gi
+------------------------------------------
+Top 3 processes by CPU usage:
+/snap/firefox/8763/usr/lib/firefox/firefox (CPU: 10.1%)
+/usr/bin/gnome-shell (CPU: 7.7%)
+/snap/firefox/8763/usr/lib/firefox/firefox (CPU: 6.6%)
+------------------------------------------
+Report generated successfully.
