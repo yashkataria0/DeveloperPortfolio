@@ -2,7 +2,7 @@
 # Author: Yash Kataria
 
 echo "=========================================="
-echo "Name: Yash Kataria | Roll No: 26010XXXXX | Date: $(date)"
+echo "Name: Yash Kataria | Roll No: 2601010277 | Date: $(date)"
 echo "=========================================="
 echo "CPU Model : $(lscpu | awk -F: '/Model name/ {gsub(/^ +/,"",$2); print $2; exit}')"
 echo "CPU Cores : $(nproc)"
